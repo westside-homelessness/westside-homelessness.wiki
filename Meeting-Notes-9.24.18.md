@@ -1,0 +1,3 @@
+* Wiki presentation by Sarah + Tien, presenting the project's page and use of Wiki and issues. If you have any questions, you can reach out to Sarah on slack (@seport)
+* Discussed list of organizations to contact by email for tech needs. Agreed to include examples of things Hack for LA can help with, including existing and past projects. Examples could include: build app, help collect and organize data, redesign website, send alerts vis sms/email, etc. 
+* Discussed [data released by the Economic Roundtable](https://economicrt.org/publication/where-we-sleep/), and in particular if there are any possible numbers we could use to create infographics about homelessness as a side project... 

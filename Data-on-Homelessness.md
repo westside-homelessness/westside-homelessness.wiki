@@ -12,6 +12,6 @@ This is a list of data points that could be useful to visualize, along with data
 Those numbers would be helpful in general (and I believe can be drawn from available data sets) but is there a way we can break them down smaller, in particular for Venice neighborhood if possible (see LAHSA - PIT count has a Venice summary)
 
 2. Data Sources
-LAHSA - 2018 PIT count results [LAHSA - 2018 PIT count results ](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ ) 
-[Econ. Roundtable - Source records from 2009-2017](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ )
-[KCET + USC story on 2018 homelessness numbers](https://www.kcet.org/shows/city-rising/a-2018-snapshot-of-homelessness-in-los-angeles-county)
+* [LAHSA - 2018 PIT count results ](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ ) 
+* [Econ. Roundtable - Source records from 2009-2017](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ )
+* [KCET + USC story on 2018 homelessness numbers](https://www.kcet.org/shows/city-rising/a-2018-snapshot-of-homelessness-in-los-angeles-county)

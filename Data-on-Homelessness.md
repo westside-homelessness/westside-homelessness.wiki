@@ -1,6 +1,6 @@
 This is a list of data points that could be useful to visualize, along with data sources to draw from... Please feel free to add to this!! 
 
-1. What numbers / questions would be useful to present? Debunk Myths or 
+1. What numbers / questions would be useful to present? 
 
 - rate at which people are becoming homeless vs rate at which people are leaving homelessness
 - Reason for becoming homeless (LAHSA - PIT data has those, broken up by SPAs) = the main one overall for LA is loss of a job, then substance abuse, although it varies quite a lot when looking at specific SPA area, including West LA... 

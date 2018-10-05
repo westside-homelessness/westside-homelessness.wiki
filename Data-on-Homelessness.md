@@ -13,5 +13,6 @@ Those numbers would be helpful in general (and I believe can be drawn from avail
 
 2. Data Sources
 * [LAHSA - 2018 PIT count results ](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ ) 
+* [presentation breaking down key numbers from LAHSA PIT count](https://www.lahsa.org/documents?id=2059-2018-greater-los-angeles-homeless-count-presentation.pdf)
 * [Econ. Roundtable - Source records from 2009-2017](https://economicrt.org/publication/los-angeles-county-homeless-count-data-library/ )
 * [KCET + USC story on 2018 homelessness numbers](https://www.kcet.org/shows/city-rising/a-2018-snapshot-of-homelessness-in-los-angeles-county)

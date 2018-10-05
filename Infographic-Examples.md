@@ -23,6 +23,9 @@ People-centric
 * [How Many Households are Like Yours (NY Times)](https://archive.nytimes.com/www.nytimes.com/interactive/2011/06/19/nyregion/how-many-households-are-like-yours.html?_r=0)
 * [Benefits by Limb (ProPublica)](http://projects.propublica.org/graphics/workers-compensation-benefits-by-limb)
 
+Game
+* [Spent Game (Urban Ministries of Durham)](http://playspent.org/)
+
 Lots more!
 * [75 interactive examples](https://www.snapapp.com/blog/75-interactive-infographic-examples-inspire-your-content-team/)
 * [The Guardian](https://www.theguardian.com/technology/data-visualisation)

@@ -6,7 +6,8 @@ This is a list of data points that could be useful to visualize, along with data
 - Reason for becoming homeless (LAHSA - PIT data has those, broken up by SPAs) = the main one overall for LA is loss of a job, then substance abuse, although it varies quite a lot when looking at specific SPA area, including West LA... 
 - breakdown of the homeless population (total number, gender, age, family and job situation...) 
 - statistics on 'recently homeless' vs persistently or chronically homeless
-- length of time homeless people have lived in a particular area or in LA... 
+- length of time homeless people have lived in a particular area or in LA = according to the LAHSA presentation below, the numbers on this is 65% of homeless people within the LA Continuum of Care (a subset of LA County) have lived in LA County for 20+ years, 81% for 5+ years... 75% of homeless people lived in LA before becoming homeless. 
+- another interesting figure is the increase in median rent in LA (32%) vs the decrease in median renter income (-3%) - between 2000-2017, from California Housing Partnership Corporation May 2017 (in LAHSA presentation below)... 
 
 
 Those numbers would be helpful in general (and I believe can be drawn from available data sets) but is there a way we can break them down smaller, in particular for Venice neighborhood if possible (see LAHSA - PIT count has a Venice summary)

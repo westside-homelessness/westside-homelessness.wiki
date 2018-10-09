@@ -27,6 +27,7 @@ Game
 * [Spent Game (Urban Ministries of Durham)](http://playspent.org/)
 
 Lots more!
+* [The Pudding](https://pudding.cool/)
 * [75 interactive examples](https://www.snapapp.com/blog/75-interactive-infographic-examples-inspire-your-content-team/)
 * [The Guardian](https://www.theguardian.com/technology/data-visualisation)
 * [Flowing Data](https://flowingdata.com/)

@@ -9,5 +9,5 @@ Meeting focused on Data Infographic Project...
 
 - Next steps
      - identify key data (Mark to take lead) 
-     - wireframe 2 options to outline possibilities... 
+     - create wireframes for 2 different options to outline possibilities (Marie + Tien + anyone else who wants to join!) 
    

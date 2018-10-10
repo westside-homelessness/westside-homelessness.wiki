@@ -1,3 +1,6 @@
+UPDATE - there is now a more detailed outline of this project in a google doc [accessible here](https://docs.google.com/document/d/10qVmswRU1kYFaCbLfsOkKxDXcaNYlWEzZXK3K3MqREk/edit#heading=h.eugfmwvup3ig)
+
+
 This is a list of data points that could be useful to visualize, along with data sources to draw from... Please feel free to add to this!! 
 
 1. What numbers / questions would be useful to present? 
